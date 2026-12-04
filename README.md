@@ -72,6 +72,13 @@ works from snapshots instead.
 
 Then: synthetic bold/italic, `local()`, variable axes, and accuracy tuning against the 95% bar.
 
+## Third-party material
+
+No font files, vendor assets or third-party code are included here. The source names typefaces,
+foundries and services in order to *identify* them; those names are trademarks of their owners, used
+nominatively, implying no affiliation. The test corpus ships only SIL Open Font License fonts, each
+with its own licence file. See `NOTICE.md`.
+
 ## Licence
 
 MIT — see `LICENSE`. Font files committed under `corpus/` carry their own OFL terms.

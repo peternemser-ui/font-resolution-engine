@@ -1,4 +1,12 @@
 /**
+ * Part of font-resolution-engine. Copyright (c) 2026 Peter Nemser. MIT licensed (see LICENSE).
+ *
+ * Third-party names: this file names typefaces, foundries and distribution services in order to
+ * identify them. Those names are trademarks of their respective owners, are used nominatively, and
+ * imply no affiliation or endorsement. No font files, vendor assets or third-party code are
+ * included in this repository. See NOTICE.md.
+ */
+/**
  * Data Sanitization Utility
  * 
  * Removes sensitive information from logs, preventing exposure of:
